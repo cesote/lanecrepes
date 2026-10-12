@@ -1,0 +1,8 @@
+# Proposta de logo que não foi adotada (não é a marca oficial)
+marca/
+
+# Sistema e editor
+desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/
