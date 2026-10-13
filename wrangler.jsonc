@@ -1,0 +1,8 @@
+// Publicação na Cloudflare (Workers): serve os arquivos da pasta public/ como site estático.
+{
+  "name": "lanecrepes",
+  "compatibility_date": "2026-01-01",
+  "assets": {
+    "directory": "./public"
+  }
+}

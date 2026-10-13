@@ -1,6 +1,9 @@
 # Proposta de logo que não foi adotada (não é a marca oficial)
 marca/
 
+# Cache local do Wrangler (ferramenta de publicação da Cloudflare)
+.wrangler/
+
 # Sistema e editor
 desktop.ini
 Thumbs.db

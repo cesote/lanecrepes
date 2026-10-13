@@ -17,15 +17,19 @@ O site substitui o PDF de cardápio que a empresa enviava aos clientes: mostra o
 
 ## Como rodar
 
-Abra o `index.html` no navegador. Para servir localmente:
+Abra o `public/index.html` no navegador. Para servir localmente:
 
 ```bash
-npx serve .
+npx serve public
 ```
+
+## Publicação
+
+O site é publicado na Cloudflare (Workers, com arquivos estáticos). O [`wrangler.jsonc`](wrangler.jsonc) aponta para a pasta `public/`, e cada envio para a branch `main` gera uma nova publicação automaticamente.
 
 ## Como editar o conteúdo
 
-Tudo fica no início do `<script>` do [`index.html`](index.html):
+Tudo fica no início do `<script>` do [`public/index.html`](public/index.html):
 
 | Bloco | O que controla |
 | --- | --- |
@@ -38,9 +42,10 @@ Tudo fica no início do `<script>` do [`index.html`](index.html):
 ## Estrutura
 
 ```
-index.html        página única (HTML, CSS e JavaScript)
-assets/           logo e fotos
-docs/preview.png  imagem de prévia deste README
+public/index.html  página única (HTML, CSS e JavaScript)
+public/assets/     logo e fotos
+wrangler.jsonc     configuração de publicação na Cloudflare
+docs/preview.png   imagem de prévia deste README
 ```
 
 ## Direitos
