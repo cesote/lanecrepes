@@ -219,12 +219,7 @@ body.has-cur, body.has-cur *{cursor:none!important}
 .menu .badge{position:absolute;top:-12px;right:20px;background:#fff;color:var(--preto);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;border-radius:99px}
 .menu .op{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--luz);font-weight:600}
 .menu h3{margin:4px 0 0;font-family:var(--serif);font-weight:600;font-size:34px;font-variation-settings:"SOFT" 100,"WONK" 1}
-.price{display:flex;align-items:baseline;gap:6px;margin:14px 0 4px}
-.price small{font-size:14px;color:var(--txt2)}
-.price b{font-family:var(--serif);font-size:48px;font-weight:700;letter-spacing:-.02em;line-height:1;font-variation-settings:"SOFT" 100,"opsz" 144}
-.price .pp{font-size:13px;color:var(--txt2)}
-.kid{font-size:12.5px;color:var(--txt2);margin-bottom:18px}
-.kid b{color:#fff;font-weight:600}
+.kid{margin:6px 0 18px;font-size:12.5px;color:var(--txt2)}
 .menu h4{display:flex;align-items:center;gap:8px;margin:14px 0 8px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
 .menu h4 i{width:8px;height:8px;border-radius:50%}
 .menu h4.sal i{background:var(--luz)} .menu h4.doc i{background:#fff}
@@ -238,7 +233,7 @@ body.has-cur, body.has-cur *{cursor:none!important}
 .menu .btn{width:100%;padding:12px 18px;font-size:14px}
 .all-note{text-align:center;color:var(--txt2);margin-top:22px;font-size:14px}
 
-/* simulador */
+/* pedido de orçamento */
 .sim{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:18px;margin-top:40px;align-items:start}
 .panel{background:var(--grafite);border:1px solid var(--linha);border-radius:30px;padding:clamp(22px,3.4vw,40px)}
 .field{margin-bottom:26px}
@@ -247,8 +242,8 @@ body.has-cur, body.has-cur *{cursor:none!important}
 .opt{border:1.5px solid var(--linha);background:rgba(255,255,255,.03);border-radius:16px;padding:12px 10px;text-align:center;cursor:pointer;transition:border-color .25s, background .25s, transform .25s}
 .opt:hover{border-color:rgba(255,255,255,.3)}
 .opt.on{border-color:var(--luz);background:rgba(46,34,216,.25);transform:translateY(-2px)}
-.opt b{display:block;font-size:13px;font-weight:600}
-.opt span{font-family:var(--serif);font-size:19px;font-weight:600}
+.opt span{display:block;font-family:var(--serif);font-size:19px;font-weight:600}
+.opt small{display:block;margin-top:2px;font-size:11.5px;color:var(--txt2)}
 .people{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
 .cnt{border:1px solid var(--linha);border-radius:18px;padding:14px 16px;background:rgba(255,255,255,.03)}
 .cnt .t{font-size:14px;font-weight:600}
@@ -397,7 +392,7 @@ body.menu-open{overflow:hidden}
 .faq .ans b{color:#fff;font-weight:600}
 @media (max-width:520px){.faq .ans{padding-left:22px}.faq summary{padding:18px}}
 
-/* ---------- simulador: extras ---------- */
+/* ---------- pedido de orçamento: extras ---------- */
 .checks{display:grid;gap:10px}
 .chk{display:flex;align-items:flex-start;gap:12px;padding:14px 16px;border:1px solid var(--linha);border-radius:16px;background:rgba(255,255,255,.03);cursor:pointer;transition:border-color .25s, background .25s}
 .chk:has(input:checked){border-color:var(--luz);background:rgba(46,34,216,.2)}
@@ -423,9 +418,6 @@ body.menu-open{overflow:hidden}
 .note-box span{font-size:20px;line-height:1.3}
 .note-box p{margin:0;font-size:15px;line-height:1.55;color:var(--txt2)}
 .note-box b{color:#fff}
-.pal-price{display:inline-flex;align-items:baseline;gap:8px;margin-top:6px;padding:10px 18px;border-radius:16px;background:var(--grafite);border:1px solid var(--linha)}
-.pal-price b{font-family:var(--serif);font-size:30px;font-weight:700;font-variation-settings:"SOFT" 100}
-.pal-price span{font-size:14px;color:var(--txt2)}
 .extras{margin-top:clamp(50px,7vw,90px)}
 .extras-t{margin:0 0 18px;font-family:var(--serif);font-weight:500;font-size:clamp(24px,2.6vw,34px);font-variation-settings:"SOFT" 100,"WONK" 1}
 .extras-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
@@ -433,7 +425,6 @@ body.menu-open{overflow:hidden}
 .extra-card img,.extra-card .ex-ico{width:110px;height:110px;flex:none;border-radius:16px;object-fit:cover}
 .extra-card .ex-ico{display:grid;place-items:center;font-size:46px;background:rgba(46,34,216,.2)}
 .extra-card b{display:block;font-family:var(--serif);font-size:22px;font-weight:600;font-variation-settings:"SOFT" 100}
-.ex-price{display:inline-block;margin:4px 0 6px;font-weight:700;color:var(--luz)}
 .extra-card p{margin:0;font-size:14px;line-height:1.5;color:var(--txt2)}
 @media (max-width:420px){.extra-card img,.extra-card .ex-ico{width:84px;height:84px}}
 
@@ -447,7 +438,6 @@ body.menu-open{overflow:hidden}
   .final .h2{font-size:clamp(40px,11vw,70px)}
   .quote{padding:20px}
   .menu{padding:24px 20px 20px}
-  .price b{font-size:42px}
   .contacts{flex-direction:column;align-items:stretch}
   footer{justify-content:center;text-align:center}
 }
@@ -502,11 +492,11 @@ body.menu-open{overflow:hidden}
       </h1>
       <p class="hero-sub">Aniversários, casamentos, confraternizações, condomínios e faculdades. A equipe da Lane Crepes chega antes, monta a estação e serve crepe salgado e doce à vontade. Você só aproveita a festa.</p>
       <div class="hero-actions">
-        <a class="btn solid mag" href="#orcamento">Simular meu evento</a>
+        <a class="btn solid mag" href="#orcamento">Pedir orçamento</a>
         <a class="btn mag" href="#cardapios">Ver cardápios</a>
       </div>
       <div class="hero-stats">
-        <div class="hs"><b id="fromPrice">R$ 30,99</b><span>a partir de, por pessoa</span></div>
+        <div class="hs"><b>4</b><span>opções de cardápio</span></div>
         <div class="hs"><b>3h</b><span>de crepe à vontade</span></div>
         <div class="hs"><b id="faixa">20 a 250</b><span>pagantes por evento</span></div>
       </div>
@@ -606,7 +596,7 @@ body.menu-open{overflow:hidden}
       <div class="step reveal"><div class="num">1</div><h3>Duração</h3><p>O evento tem 3 horas. Nas 2 primeiras é servido o crepe francês salgado à vontade; na hora seguinte, o crepe doce à vontade.</p></div>
       <div class="step reveal"><div class="num">2</div><h3>Preparação</h3><p>Nossa equipe chega 1 hora antes do início para montar a estação e deixar tudo pronto. No local, só precisa de tomada 220V e uma bancada ou mesa.</p></div>
       <div class="step reveal"><div class="num">3</div><h3>Cardápio</h3><p>O cardápio é escolhido antes do evento e o valor é cobrado por pessoa. De 20 a 250 pagantes por evento.</p></div>
-      <div class="step reveal"><div class="num">4</div><h3>Valores</h3><p>Adultos pagam inteira. Crianças de 6 a 12 anos pagam meia, e de 0 a 5 anos não pagam.</p></div>
+      <div class="step reveal"><div class="num">4</div><h3>Quem paga</h3><p>Adultos pagam inteira. Crianças de 6 a 12 anos pagam meia, e de 0 a 5 anos não pagam.</p></div>
     </div>
   </div>
 </section>
@@ -616,10 +606,10 @@ body.menu-open{overflow:hidden}
   <div class="wrap">
     <div class="eyebrow reveal"><b>04</b> Cardápios</div>
     <h2 class="h2 reveal">Escolha o seu<br><em>cardápio.</em></h2>
-    <p class="lead reveal">Quatro opções com preço fechado por pessoa. Todos os salgados levam mussarela, e os doces vêm com calda e sorvete.</p>
+    <p class="lead reveal">Quatro opções de cardápio. Todos os salgados levam mussarela, e os doces vêm com calda e sorvete.</p>
     <div class="note-box reveal"><span aria-hidden="true">💡</span><p><b>Cada cardápio tem ingredientes próprios.</b> Mesmo quando o nome do sabor parece igual, a receita pode mudar de uma opção para outra (o tipo de tomate, por exemplo). Na dúvida, pergunte pra gente.</p></div>
     <div class="menus" id="menus"></div>
-    <p class="all-note reveal">Valores por pessoa. Crianças de 6 a 12 anos pagam meia; de 0 a 5 anos não pagam. Mínimo de 20 pagantes.</p>
+    <p class="all-note reveal">Crianças de 6 a 12 anos pagam meia; de 0 a 5 anos não pagam. Mínimo de 20 pagantes. O valor a gente passa pelo WhatsApp, junto com o orçamento.</p>
   </div>
 </section>
 
@@ -630,14 +620,13 @@ body.menu-open{overflow:hidden}
       <div class="eyebrow reveal"><b>05</b> Palito e adicionais</div>
       <h2 class="h2 reveal">Também tem<br><em>crepe no palito.</em></h2>
       <p class="lead reveal">Prático pra comer em pé, andando pela festa. Além do crepe francês, a Lane Crepes também leva a estação de crepe no palito pro seu evento.</p>
-      <div class="pal-price reveal"><b id="palPreco">R$ 10,00</b><span>por unidade</span></div>
       <div class="flavors">
         <div class="flv reveal"><h4 class="sal"><i></i>Salgados</h4><ul id="palSal"></ul></div>
         <div class="flv reveal"><h4 class="doc"><i></i>Doces</h4><ul id="palDoc"></ul></div>
       </div>
       <div class="pal-actions reveal">
         <a class="btn solid mag" data-wa data-wa-msg="Olá, Lane Crepes! Vim pelo site e quero um orçamento de crepe no palito para o meu evento." href="#">Pedir crepe no palito</a>
-        <a class="btn mag" href="#orcamento">Somar no orçamento</a>
+        <a class="btn mag" href="#orcamento" id="addPalito">Incluir no pedido</a>
       </div>
     </div>
     <div class="pal-photos reveal">
@@ -650,11 +639,11 @@ body.menu-open{overflow:hidden}
     <div class="extras-grid">
       <div class="extra-card reveal">
         <img src="assets/fotos/salada.jpg" alt="Travessa de salada com folhas, tomate-cereja, manga, queijo e tomate seco" loading="lazy">
-        <div><b>Salada</b><span class="ex-price" id="saladaPreco">R$ 80,00</span><p>Serve de 10 a 12 pessoas. Vendida à parte, se você quiser incluir no evento.</p></div>
+        <div><b>Salada</b><p>Serve de 10 a 12 pessoas. Vendida à parte, se você quiser incluir no evento.</p></div>
       </div>
       <div class="extra-card reveal">
         <div class="ex-ico" aria-hidden="true">🍦</div>
-        <div><b>Cones para servir</b><span class="ex-price" id="conePreco">R$ 1,50 por cone</span><p>Para servir o crepe sem prato, cobrados à parte.</p></div>
+        <div><b>Cones para servir</b><p>Para servir o crepe sem prato, cobrados à parte.</p></div>
       </div>
     </div>
   </div>
@@ -673,8 +662,8 @@ body.menu-open{overflow:hidden}
 <section class="sec" id="orcamento">
   <div class="wrap">
     <div class="eyebrow reveal"><b>07</b> Orçamento</div>
-    <h2 class="h2 reveal">Quanto fica<br><em>o seu evento?</em></h2>
-    <p class="lead reveal">Monte uma estimativa em segundos e mande o pedido pronto pro nosso WhatsApp.</p>
+    <h2 class="h2 reveal">Peça seu<br><em>orçamento.</em></h2>
+    <p class="lead reveal">Conta como vai ser o seu evento e manda o pedido pronto pro nosso WhatsApp. A gente responde com o valor.</p>
     <div class="sim">
       <div class="panel reveal">
         <div class="field">
@@ -697,16 +686,16 @@ body.menu-open{overflow:hidden}
           <span class="lbl">3. Adicionais (opcional)</span>
           <div class="checks">
             <div class="addon">
-              <label class="chk"><input type="checkbox" id="palitoChk"><span><b>Crepe no palito</b><span id="palitoTxt">R$ 10,00 por unidade</span></span></label>
+              <label class="chk"><input type="checkbox" id="palitoChk"><span><b>Crepe no palito</b><span>vendido por unidade</span></span></label>
               <div class="addon-qty" id="palitoQtyWrap" hidden><span>Quantos palitos?</span>
                 <div class="stepper"><button type="button" data-k="palitoQtd" data-d="-10" aria-label="Menos 10 palitos">−</button><input type="number" id="palitoQtd" min="0" value="50" inputmode="numeric" aria-label="Quantidade de crepes no palito"><button type="button" data-k="palitoQtd" data-d="10" aria-label="Mais 10 palitos">+</button></div></div>
             </div>
             <div class="addon">
-              <label class="chk"><input type="checkbox" id="saladaChk"><span><b>Salada</b><span id="saladaTxt">R$ 80,00, vendida à parte</span></span></label>
+              <label class="chk"><input type="checkbox" id="saladaChk"><span><b>Salada</b><span>cada uma serve de 10 a 12 pessoas</span></span></label>
               <div class="addon-qty" id="saladaQtyWrap" hidden><span>Quantas saladas?</span>
                 <div class="stepper"><button type="button" data-k="saladaQtd" data-d="-1" aria-label="Menos uma salada">−</button><input type="number" id="saladaQtd" min="0" value="1" inputmode="numeric" aria-label="Quantidade de saladas"><button type="button" data-k="saladaQtd" data-d="1" aria-label="Mais uma salada">+</button></div></div>
             </div>
-            <label class="chk"><input type="checkbox" id="cones"><span><b>Cones para servir</b><span id="coneTxt">R$ 1,50 por cone, à parte</span></span></label>
+            <label class="chk"><input type="checkbox" id="cones"><span><b>Cones para servir</b><span>para servir o crepe sem prato</span></span></label>
           </div>
         </div>
         <div class="field" style="margin-bottom:0">
@@ -725,13 +714,13 @@ body.menu-open{overflow:hidden}
         </div>
       </div>
       <div class="result reveal">
-        <span class="lbl">Estimativa do evento</span>
-        <div class="total" id="total">R$ 0,00</div>
+        <span class="lbl">Resumo do pedido</span>
+        <div class="total" id="total">0 convidados</div>
         <div class="total-sub" id="totalSub"></div>
         <div class="alert" id="alert" role="status" hidden></div>
         <div class="lines" id="lines"></div>
-        <button class="btn mag" id="send" type="button"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.3 23.7l6.2-1.6a11.8 11.8 0 0 0 5.6 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.2Zm-8.4 18.1c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12.1 21.6Zm5.4-7.3c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.2c-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5a9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.5 2.5 1 3 .8 3.5.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3Z"/></svg>Pedir no WhatsApp</button>
-        <p class="disc" id="disc">Valor estimado com base no cardápio escolhido. A equipe confirma o orçamento final com você.</p>
+        <button class="btn mag" id="send" type="button"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 1.9 17.7L.3 23.7l6.2-1.6a11.8 11.8 0 0 0 5.6 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.2Zm-8.4 18.1c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12.1 21.6Zm5.4-7.3c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.2c-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5a9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.5 2.5 1 3 .8 3.5.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3Z"/></svg>Enviar pelo WhatsApp</button>
+        <p class="disc" id="disc">A equipe confirma se a data está livre e responde com o valor pelo WhatsApp.</p>
       </div>
     </div>
   </div>
@@ -774,8 +763,9 @@ body.menu-open{overflow:hidden}
 
 <script>
 /* =========================================================
-   DADOS DO SITE — edite aqui para atualizar preços, cardápios,
-   WhatsApp e fotos, sem mexer no resto do código.
+   DADOS DO SITE — edite aqui para atualizar cardápios, WhatsApp,
+   fotos e perguntas, sem mexer no resto do código.
+   O site não mostra valores: a Lane Crepes passa o preço pelo WhatsApp.
    ========================================================= */
 const CONFIG = {
   // Número do WhatsApp com DDI + DDD, só números. Ex.: '5511999999999'
@@ -788,25 +778,22 @@ const CONFIG = {
   regiao: 'Curitiba e região metropolitana',
   minimoPessoas: 20,             // pagantes: adultos + crianças a partir de 6 anos
   maximoPessoas: 250,            // também contando só pagantes
-  precoPalito: 10,               // crepe no palito, por unidade
-  precoSalada: 80,               // salada, vendida à parte
   saladaServe: [10, 12],         // pessoas servidas por salada
-  precoCone: 1.50,               // cone para servir o crepe, por cone, à parte
-  sinal: 30,                     // % pago ao fechar o contrato; o restante no dia do evento
+  sinal: 30,                    // % pago ao fechar o contrato; o restante no dia do evento
   pagamento: 'PIX, débito ou crédito à vista',
 };
 
 const CARDAPIOS = [
-  { nome: 'Opção 1', preco: 30.99,
+  { nome: 'Opção 1',
     salgados: ['Mussarela, tomate seco e rúcula', 'Mussarela, champignon', 'Mussarela, milho e ervilha', 'Mussarela, palmito e azeitona'],
     doces: ['Banana, canela e leite condensado', 'Morango com chocolate', 'Suzette'] },
-  { nome: 'Opção 2', preco: 34.99,
+  { nome: 'Opção 2',
     salgados: ['Mussarela, frango e requeijão', 'Mussarela, calabresa e cebola crispy', 'Mussarela, tomate e manjericão', 'Mussarela, presunto, milho e ervilha', 'Mussarela, rúcula e tomate'],
     doces: ['Dois amores', 'Suzette', 'Banana com leite condensado'] },
-  { nome: 'Opção 3', preco: 38.99,
+  { nome: 'Opção 3',
     salgados: ['Mussarela, bolonhesa e cheddar', 'Mussarela, frango e requeijão', 'Mussarela, gorgonzola e parmesão', 'Mussarela, tomate e manjericão', 'Mussarela, milho e palmito'],
     doces: ['Morango com chocolate', 'Banana com leite condensado', 'Suzette'] },
-  { nome: 'Opção 4', preco: 41.99,
+  { nome: 'Opção 4',
     salgados: ['Mussarela, carne desfiada e cream cheese', 'Mussarela, bolonhesa', 'Mussarela, gorgonzola e parmesão', 'Mussarela, milho e palmito', 'Mussarela, tomate e manjericão'],
     doces: ['Dois amores', 'Strogonoff de amêndoas', 'Banana com doce de leite'] },
 ];
@@ -820,15 +807,16 @@ const FOTOS = [
   { src: 'assets/fotos/crepe-frango.jpg', legenda: 'Frango com requeijão', alt: 'Crepe salgado de frango desfiado com requeijão e batata palha' },
 ];
 
-// Crepe no palito: sabores servidos nos eventos (preço por unidade em CONFIG.precoPalito)
+// Crepe no palito: sabores servidos nos eventos
 const PALITO = {
   salgados: ['Queijo', 'Pizza', 'Calabresa com queijo', 'Vina', 'Vina com queijo'],
   doces: ['Chocolate preto', 'Chocolate branco', 'Prestígio', 'Dois amores'],
 };
 
 // Perguntas frequentes (aparecem na seção "Dúvidas")
-const real = v => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
 const FAQ = [
+  { ic: '💬', q: 'Quanto custa?',
+    a: 'O valor depende do <b>cardápio</b>, do <b>número de convidados</b> e do <b>local</b> do evento. Preencha o pedido de orçamento aqui embaixo e mande pelo WhatsApp: a gente responde com o valor.' },
   { ic: '👥', q: 'Qual o mínimo e o máximo de convidados?',
     a: `O mínimo é de <b>${CONFIG.minimoPessoas}</b> e o máximo é de <b>${CONFIG.maximoPessoas} pessoas pagantes</b> (adultos e crianças a partir de 6 anos). A equipe é montada de acordo com o tamanho do evento.` },
   { ic: '🧒', q: 'Criança paga?',
@@ -840,15 +828,15 @@ const FAQ = [
   { ic: '🔌', q: 'O que eu preciso providenciar no local?',
     a: 'Uma <b>tomada 220V</b> e uma <b>bancada ou mesa</b> para a nossa estação. Pratos, talheres e as mesas dos convidados também ficam por conta de quem contrata.' },
   { ic: '🍦', q: 'Dá para servir sem prato?',
-    a: `Sim: a gente oferece <b>cones para servir o crepe</b>, a <b>${real(CONFIG.precoCone)} por cone</b>, cobrados à parte.` },
-  { ic: '🍢', q: 'Quanto custa o crepe no palito? E a salada?',
-    a: `O crepe no palito sai por <b>${real(CONFIG.precoPalito)} a unidade</b>. A salada é vendida à parte, por <b>${real(CONFIG.precoSalada)}</b>, e serve de <b>${CONFIG.saladaServe[0]} a ${CONFIG.saladaServe[1]} pessoas</b>.` },
+    a: 'Sim: a gente oferece <b>cones para servir o crepe</b>, cobrados à parte.' },
+  { ic: '🍢', q: 'O crepe no palito e a salada estão inclusos?',
+    a: `Não, eles são pedidos <b>à parte</b>. O crepe no palito é vendido por unidade, e cada salada serve de <b>${CONFIG.saladaServe[0]} a ${CONFIG.saladaServe[1]} pessoas</b>. É só marcar no pedido de orçamento que a gente inclui no valor.` },
   { ic: '⏱️', q: 'Posso contratar mais tempo de evento?',
     a: 'Pode. A <b>hora extra</b> é combinada direto com a gente, de acordo com o seu evento.' },
   { ic: '💳', q: 'Como funciona o pagamento?',
     a: `Para fechar o contrato, você paga <b>${CONFIG.sinal}% de sinal</b>. O restante é pago <b>no dia do evento</b>. Aceitamos <b>${CONFIG.pagamento}</b>.` },
   { ic: '📅', q: 'Como faço para reservar?',
-    a: 'Monte a estimativa no simulador abaixo e mande pelo WhatsApp. A equipe confirma se a data está livre e passa o valor final.' },
+    a: 'Preencha o pedido de orçamento aqui embaixo e mande pelo WhatsApp. A equipe confirma se a data está livre e passa o valor.' },
 ];
 
 /* ========================================================= */
@@ -860,14 +848,11 @@ const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fine = matchMedia('(pointer: fine)').matches;
 const ease = { io: t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2, out: t => 1 - Math.pow(1 - t, 3) };
-const brl = v => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
-const meia = p => Math.round(p * 100 / 2) / 100;
 
 let toastT;
 function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on'), 2600); }
 
 /* ---------- entrada do hero ---------- */
-$('#fromPrice').textContent = brl(Math.min(...CARDAPIOS.map(c => c.preco)));
 $$('.hl .ln > span').forEach((s, i) => s.style.transitionDelay = `${i * 120}ms`);
 requestAnimationFrame(() => setTimeout(() => document.body.classList.add('ready'), 120));
 
@@ -966,9 +951,6 @@ $('#palSal').innerHTML = PALITO.salgados.map(s => `<li>${s}</li>`).join('');
 $('#palDoc').innerHTML = PALITO.doces.map(s => `<li>${s}</li>`).join('');
 $('#faq').innerHTML = FAQ.map((f, i) => `<details class="reveal"${i === 0 ? ' open' : ''}>
   <summary><span class="ic" aria-hidden="true">${f.ic}</span>${f.q}</summary><div class="ans">${f.a}</div></details>`).join('');
-$('#palPreco').textContent = real(CONFIG.precoPalito);
-$('#saladaPreco').textContent = real(CONFIG.precoSalada);
-$('#conePreco').textContent = `${real(CONFIG.precoCone)} por cone`;
 
 /* ---------- menu mobile ---------- */
 const burger = $('#burger');
@@ -1086,13 +1068,12 @@ const TOP = CARDAPIOS.length - 1;
 $('#menus').innerHTML = CARDAPIOS.map((c, i) => `<article class="menu reveal${i === TOP ? ' top' : ''}" data-i="${i}">
   ${i === TOP ? '<span class="badge">Mais completo</span>' : ''}
   <div class="op">Cardápio</div><h3>${c.nome}</h3>
-  <div class="price"><small>R$</small><b>${brl(c.preco).replace('R$', '').trim()}</b><span class="pp">/pessoa</span></div>
-  <div class="kid">Criança de 6 a 12: <b>${brl(meia(c.preco))}</b></div>
+  <div class="kid">${c.salgados.length} salgados · ${c.doces.length} doces</div>
   <h4 class="sal"><i></i>Salgados <span>· com mussarela</span></h4>
   <ul>${c.salgados.map(s => `<li>${semMussarela(s)}</li>`).join('')}</ul>
   <h4 class="doc"><i></i>Doces <span>· com calda e sorvete</span></h4>
   <ul>${c.doces.map(s => `<li>${s}</li>`).join('')}</ul>
-  <div class="foot"><div class="extra">🍨 Doces com calda e sorvete</div><button class="btn mag" type="button" data-pick="${i}">Simular com a ${c.nome}</button></div>
+  <div class="foot"><div class="extra">🍨 Doces com calda e sorvete</div><button class="btn mag" type="button" data-pick="${i}">Quero a ${c.nome}</button></div>
 </article>`).join('');
 if (fine && !reduce) $$('.menu').forEach(card => {
   card.addEventListener('pointermove', e => {
@@ -1102,46 +1083,36 @@ if (fine && !reduce) $$('.menu').forEach(card => {
   card.addEventListener('pointerleave', () => card.style.transform = '');
 });
 
-/* ---------- simulador ---------- */
+/* ---------- pedido de orçamento (sem valores: o preço vem pelo WhatsApp) ---------- */
 let escolha = 0;
-$('#opts').innerHTML = CARDAPIOS.map((c, i) => `<button type="button" class="opt${i === 0 ? ' on' : ''}" data-i="${i}"><b>${c.nome}</b><span>${brl(c.preco)}</span></button>`).join('');
+$('#opts').innerHTML = CARDAPIOS.map((c, i) => `<button type="button" class="opt${i === 0 ? ' on' : ''}" data-i="${i}"><span>${c.nome}</span><small>${c.salgados.length} salgados · ${c.doces.length} doces</small></button>`).join('');
 const inA = $('#adultos'), inC = $('#criancas'), inB = $('#bebes'), totalEl = $('#total');
 const chkCone = $('#cones'), chkPalito = $('#palitoChk'), chkSalada = $('#saladaChk');
 const inPalito = $('#palitoQtd'), inSalada = $('#saladaQtd'), selRegiao = $('#regiao');
-let shown = 0, animRaf;
-// diminui a fonte do total até caber no cartão (valores grandes, telas estreitas)
-function fitTotal(to) {
-  totalEl.style.fontSize = ''; totalEl.textContent = brl(to);
+const plural = (q, um, varios) => `${q} ${q === 1 ? um : varios}`;
+// diminui a fonte do resumo até caber no cartão (telas estreitas)
+function fitTotal(txt) {
+  totalEl.style.fontSize = ''; totalEl.textContent = txt;
   let s = parseFloat(getComputedStyle(totalEl).fontSize);
   while (totalEl.scrollWidth > totalEl.clientWidth && s > 22) { s -= 2; totalEl.style.fontSize = s + 'px'; }
 }
-function animateTotal(to) {
-  cancelAnimationFrame(animRaf);
-  fitTotal(to);
-  const from = shown, t0 = performance.now();
-  (function loop(now) {
-    const t = reduce ? 1 : clamp((now - t0) / 600); shown = from + (to - from) * ease.out(t);
-    totalEl.textContent = brl(shown); if (t < 1) animRaf = requestAnimationFrame(loop);
-  })(t0);
-}
 const n = el => Math.max(0, Math.floor(+el.value || 0));
-function calc() {
-  const c = CARDAPIOS[escolha], a = n(inA), k = n(inC), b = n(inB), pm = meia(c.preco);
+function resumo() {
+  const c = CARDAPIOS[escolha], a = n(inA), k = n(inC), b = n(inB);
   const qPalito = chkPalito.checked ? n(inPalito) : 0, qSalada = chkSalada.checked ? n(inSalada) : 0;
-  const crepes = a * c.preco + k * pm, palito = qPalito * CONFIG.precoPalito, salada = qSalada * CONFIG.precoSalada;
-  const total = Math.round((crepes + palito + salada) * 100) / 100;
   const pagantes = a + k, rm = selRegiao.value === 'rm';
   $('#palitoQtyWrap').hidden = !chkPalito.checked;
   $('#saladaQtyWrap').hidden = !chkSalada.checked;
-  $('#totalSub').textContent = rm ? '+ deslocamento a combinar (região metropolitana)' : '';
+  fitTotal(plural(a + k + b, 'convidado', 'convidados'));
+  $('#totalSub').textContent = `${c.nome} · ${rm ? 'região metropolitana' : 'Curitiba'}`;
   $('#lines').innerHTML = `<div><span>Cardápio</span><b>${c.nome}</b></div>
-    <div><span>${a} adulto${a === 1 ? '' : 's'} × ${brl(c.preco)}</span><b>${brl(a * c.preco)}</b></div>
-    <div><span>${k} criança${k === 1 ? '' : 's'} (6–12) × ${brl(pm)}</span><b>${brl(k * pm)}</b></div>
-    ${b ? `<div><span>${b} criança${b === 1 ? '' : 's'} de 0 a 5 anos</span><b>grátis</b></div>` : ''}
-    ${qPalito ? `<div><span>${qPalito} crepe${qPalito === 1 ? '' : 's'} no palito × ${brl(CONFIG.precoPalito)}</span><b>${brl(palito)}</b></div>` : ''}
-    ${qSalada ? `<div><span>${qSalada} salada${qSalada === 1 ? '' : 's'} × ${brl(CONFIG.precoSalada)}</span><b>${brl(salada)}</b></div>` : ''}
-    ${chkCone.checked ? `<div><span>Cones para servir</span><b>${brl(CONFIG.precoCone)} por cone</b></div>` : ''}
-    <div><span>Deslocamento</span><b>${rm ? 'a combinar' : 'sem taxa em Curitiba'}</b></div>
+    <div><span>Adultos</span><b>${a}</b></div>
+    <div><span>Crianças de 6 a 12 anos</span><b>${k}</b></div>
+    ${b ? `<div><span>Crianças de 0 a 5 anos</span><b>${b}</b></div>` : ''}
+    ${qPalito ? `<div><span>Crepe no palito</span><b>${plural(qPalito, 'unidade', 'unidades')}</b></div>` : ''}
+    ${qSalada ? `<div><span>Salada</span><b>${plural(qSalada, 'salada', 'saladas')}</b></div>` : ''}
+    ${chkCone.checked ? '<div><span>Cones para servir</span><b>sim</b></div>' : ''}
+    <div><span>Local</span><b>${rm ? 'Região metropolitana' : 'Curitiba'}</b></div>
     <div><span>Duração</span><b>3h (2h salgado + 1h doce)</b></div>`;
   const alerta = $('#alert');
   alerta.textContent = pagantes < CONFIG.minimoPessoas
@@ -1150,48 +1121,47 @@ function calc() {
       ? `Mais de ${CONFIG.maximoPessoas} pagantes? Fale com a equipe para montar o seu evento.`
       : '';
   alerta.hidden = !alerta.textContent;
-  animateTotal(total);
-  return { c, a, k, b, qPalito, qSalada, rm, total };
+  return { c, a, k, b, qPalito, qSalada, rm };
 }
-function pick(i) { escolha = i; $$('.opt').forEach(o => o.classList.toggle('on', +o.dataset.i === i)); calc(); }
+function pick(i) { escolha = i; $$('.opt').forEach(o => o.classList.toggle('on', +o.dataset.i === i)); resumo(); }
 $('#opts').addEventListener('click', e => { const o = e.target.closest('.opt'); if (o) pick(+o.dataset.i); });
 $('#menus').addEventListener('click', e => {
   const b = e.target.closest('[data-pick]'); if (!b) return;
   pick(+b.dataset.pick); $('#orcamento').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
   toast(`${CARDAPIOS[+b.dataset.pick].nome} selecionada`);
 });
-$$('.stepper button').forEach(b => b.addEventListener('click', () => { const el = $('#' + b.dataset.k); el.value = Math.max(0, n(el) + +b.dataset.d); calc(); }));
-[inA, inC, inB, inPalito, inSalada].forEach(el => el.addEventListener('input', calc));
-[chkCone, selRegiao].forEach(el => el.addEventListener('change', calc));
+$$('.stepper button').forEach(b => b.addEventListener('click', () => { const el = $('#' + b.dataset.k); el.value = Math.max(0, n(el) + +b.dataset.d); resumo(); }));
+[inA, inC, inB, inPalito, inSalada].forEach(el => el.addEventListener('input', resumo));
+[chkCone, selRegiao].forEach(el => el.addEventListener('change', resumo));
 // ao marcar pela primeira vez, sugere 1 palito por pagante e saladas para todos os convidados
 let palitoSugerido = false, saladaSugerida = false;
 chkPalito.addEventListener('change', () => {
   if (chkPalito.checked && !palitoSugerido) { inPalito.value = Math.max(1, n(inA) + n(inC)); palitoSugerido = true; }
-  calc();
+  resumo();
 });
 chkSalada.addEventListener('change', () => {
   if (chkSalada.checked && !saladaSugerida) { inSalada.value = Math.max(1, Math.ceil((n(inA) + n(inC) + n(inB)) / CONFIG.saladaServe[1])); saladaSugerida = true; }
-  calc();
+  resumo();
 });
-$('#palitoTxt').textContent = `${brl(CONFIG.precoPalito)} por unidade`;
-$('#saladaTxt').textContent = `${brl(CONFIG.precoSalada)} cada · serve de ${CONFIG.saladaServe[0]} a ${CONFIG.saladaServe[1]} pessoas`;
-$('#coneTxt').textContent = `${brl(CONFIG.precoCone)} por cone, à parte`;
-$('#disc').textContent = `Valor estimado. A equipe confirma a data e o valor final. Para fechar o contrato: ${CONFIG.sinal}% de sinal e o restante no dia do evento (${CONFIG.pagamento}).`;
-calc();
+// botão "Incluir no pedido" da seção do palito já marca o palito no formulário
+$('#addPalito').addEventListener('click', () => {
+  if (!chkPalito.checked) { chkPalito.checked = true; chkPalito.dispatchEvent(new Event('change')); }
+});
+resumo();
 
 $('#send').addEventListener('click', () => {
-  const { c, a, k, b, qPalito, qSalada, rm, total } = calc();
+  const { c, a, k, b, qPalito, qSalada, rm } = resumo();
   const nome = $('#nome').value.trim(), local = $('#local').value.trim(), tipo = $('#tipo').value, dataV = $('#data').value;
   const dataFmt = dataV ? dataV.split('-').reverse().join('/') : 'a definir';
   const onde = (rm ? 'Região metropolitana' : 'Curitiba') + (local ? ` (${local})` : '');
   const msg = [
     `Olá, Lane Crepes! ${nome ? `Meu nome é ${nome}. ` : ''}Quero um orçamento de crepe francês para evento.`, '',
     `• Tipo de evento: ${tipo}`, `• Data: ${dataFmt}`, `• Local: ${onde}`,
-    `• Cardápio: ${c.nome} (${brl(c.preco)} por pessoa)`, `• Adultos: ${a}`, `• Crianças de 6 a 12 anos: ${k}`, `• Crianças de 0 a 5 anos: ${b}`,
-    ...(qPalito ? [`• Crepe no palito: ${qPalito} unidade${qPalito === 1 ? '' : 's'}`] : []),
+    `• Cardápio: ${c.nome}`, `• Adultos: ${a}`, `• Crianças de 6 a 12 anos: ${k}`, `• Crianças de 0 a 5 anos: ${b}`,
+    ...(qPalito ? [`• Crepe no palito: ${plural(qPalito, 'unidade', 'unidades')}`] : []),
     ...(qSalada ? [`• Salada: ${qSalada}`] : []),
-    ...(chkCone.checked ? [`• Quero cones para servir (${brl(CONFIG.precoCone)} por cone)`] : []), '',
-    `Estimativa pelo site: ${brl(total)}${rm ? ' + deslocamento a combinar' : ''}`,
+    ...(chkCone.checked ? ['• Quero cones para servir'] : []), '',
+    'Pode me passar o valor?',
   ].join('\n');
   const num = String(CONFIG.whatsapp || '').replace(/\D/g, '');
   if (num) { window.open(`https://wa.me/${num}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener'); return; }
